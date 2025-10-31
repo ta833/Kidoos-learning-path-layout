@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kidoos Learning Path</title>
+ <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+      color: #333;
+    }
+
+     .top-bar {
+      background-color: #8b008b;
+      color: white;
+      padding: 8px 0;
+      font-size: 15px;
+    }
+
+    .top-bar i {
+      color: #fff;
+      margin-right: 8px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand img {
+      height: 60px;
+      animation: logoZoom 3s infinite alternate ease-in-out;
+    }
+
+    @keyframes logoZoom {
+      from { transform: scale(1); }
+      to { transform: scale(1.15); }
+    }
+
+    .navbar-nav .nav-link {
+      font-weight: 600;
+      color: #333;
+      margin-right: 20px;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #ff6600;
+    }
+
+
+    h2, h3 {
+      margin: 0;
+    }
+
+    .learning-path {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .learning-path h4 {
+      color: purple;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .learning-path h2 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 40px;
+    }
+
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      width: 250px;
+      padding: 30px 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+
+    .icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Color variations for icons */
+    .blue { background-color: #00bcd4; }
+    .orange { background-color: #ff7043; }
+    .green { background-color: #8bc34a; }
+    .purple { background-color: #9c27b0; }
+
+    .icon svg {
+      width: 40px;
+      height: 40px;
+      fill: #fff;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .card span {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .blue-text { color: #00bcd4; }
+    .orange-text { color: #ff7043; }
+    .green-text { color: #8bc34a; }
+    .purple-text { color: #9c27b0; }
+
+    .card p {
+      font-size: 14px;
+      color: #777;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .cards-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+     section.about-kidoos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 60px 40px;
+      gap: 40px;
+    }
+
+    .about-img {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .about-img img {
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .about-content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .about-content h4 {
+      color: #7b1fa2; /* purple */
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .about-content h2 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #1a1a1a;
+    }
+
+    .about-content p {
+      color: #666;
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .feature:hover {
+      transform: translateX(8px);
+    }
+
+    .feature .icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+
+    .purple { background-color: #9c27b0; }
+    .green { background-color: #4caf50; }
+    .orange { background-color: #ff7043; }
+
+    .feature h5 {
+      font-size: 17px;
+      color: #004a9f;
+      font-weight: 600;
+    }
+
+    @media (max-width: 900px) {
+      section.about-kidoos {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-content {
+        text-align: center;
+      }
+
+      .feature {
+        justify-content: center;
+      }
+    }
+
+
+ /*footer*/
+    .footer1{
+          background: url('indimg7.jpg') no-repeat center top;
+          height: 90vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer {
+      
+      background-color: #b8e5ff;
+      border-top-left-radius: 0px;
+      border-top-right-radius: 0px;
+      padding: 60px 20px;
+      margin-top: 200px;
+    }
+
+    .footer h5 {
+      color: #2d009e;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .footer p {
+      color: #333;
+      font-size: 15px;
+    }
+
+    .contact-info i {
+      color: #7a00cc;
+      margin-right: 10px;
+    }
+
+    .social-icons a {
+      display: inline-block;
+      margin: 8px;
+      background: #fff;
+      color: #2d009e;
+      width: 38px;
+      height: 38px;
+      line-height: 38px;
+      border-radius: 50%;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      background: #7a00cc;
+      color: #fff;
+    }
+
+    .blog-item {
+      display: flex;
+      margin-bottom: 15px;
+    }
+
+    .blog-item img {
+      width: 80px;
+      height: 80px;
+      border-radius: 10px;
+      margin-right: 15px;
+      object-fit: cover;
+    }
+
+    .subscribe input {
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin-top: 10px;
+    }
+
+    .subscribe button {
+      background-color: #7a00cc;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 20px;
+      margin-top: 15px;
+      width: 100%;
+      transition: 0.3s;
+    }
+
+    .subscribe button:hover {
+      background-color: #580099;
+    }
+
+    @media (max-width: 768px) {
+      .footer {
+        text-align: center;
+      }
+      .blog-item {
+        flex-direction: column;
+        align-items: center;
+      }
+      .blog-item img {
+        margin-bottom: 10px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+   <!-- Top Bar -->
+  <div class="top-bar text-center">
+    <div class="container d-flex justify-content-between">
+      <div><i class="fa-regular fa-clock"></i> 9:30am - 6:30pm Mon - Sun</div>
+      <div><i class="fa-solid fa-phone"></i> +974 44488899966</div>
+      <div><i class="fa-solid fa-location-dot"></i> Doha, Qatar</div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light py-3">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="logo.jpg" alt="Kidoos Logo">
+      </a>
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link text-success" href="#">ABOUT</a></li>
+        <li class="nav-item">
+          <a class="nav-link text-warning" href="#">CLASSES</a>
+        </li>
+        <li class="nav-item"><a class="nav-link text-primary" href="#">BLOG</a></li>
+        <li class="nav-item"><a class="nav-link text-danger" href="#">PAGES</a></li>
+        <li class="nav-item"><a class="nav-link text-primary" href="#">CONTACT</a></li>
+      </ul>
+
+      <a href="login.html"><button class="btn btn-danger ms-3">LOGIN</button></a>
+    </div>
+  </nav>
+
+
+  <section class="learning-path">
+    <h4>Welcome to Our Kidoos School</h4>
+    <h2>Best Education in Our Kindergarden</h2>
+
+    <div class="cards-container">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="icon blue">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4
+                     v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </div>
+        <h3>Toddler</h3>
+        <span class="blue-text">(1.5 - 2 years)</span>
+        <p>Since have been vsnary arenre reabe software enneern partne have been and visionary</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="icon orange">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17 4h-2V2h-6v2H7v2h10V4zM5 8v12h14V8H5zm4 10H7v-2h2v2zm0-4H7v-2h2v2zm8 4h-6v-6h6v6z"/>
+          </svg>
+        </div>
+        <h3>Pre-K Program</h3>
+        <span class="orange-text">(4 - 5 years)</span>
+        <p>Since have been vsnary arenre reabe software enneern partne have been and visionary</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="icon green">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12 2a5 5 0 00-5 5v3H6a2 2 0 00-2 2v8h16v-8a2 2 0 00-2-2h-1V7a5 5 0 00-5-5z"/>
+          </svg>
+        </div>
+        <h3>Pre-school</h3>
+        <span class="green-text">(2 - 3 years)</span>
+        <p>Since have been vsnary arenre reabe software enneern partne have been and visionary</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <div class="icon purple">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 
+                     2 0 01-2-2V5a2 2 0 012-2zm7 10h2v2h-2v-2zm-4 0h2v2H8v-2zm8 0h2v2h-2v-2z"/>
+          </svg>
+        </div>
+        <h3>Kindergarden</h3>
+        <span class="purple-text">(3 - 4 years)</span>
+        <p>Since have been vsnary arenre reabe software enneern partne have been and visionary</p>
+      </div>
+
+    </div>
+  </section>
+ <section class="about-kidoos">
+    <!-- Left Image -->
+    <div class="about-img">
+      <img src="about.jpg" alt="Kids Playing">
+    </div>
+
+    <!-- Right Content -->
+    <div class="about-content">
+      <h4>About Our Kidoos</h4>
+      <h2>Special Attention For Every Child</h2>
+      <p>
+        Personalized learning plans, small-group instruction, mentorship programs, and support
+        for children with special needs.
+      </p>
+
+      <div class="feature">
+        <div class="icon purple">+</div>
+        <h5>Learning Environment</h5>
+      </div>
+
+      <div class="feature">
+        <div class="icon green">+</div>
+        <h5>Professional Teachers</h5>
+      </div>
+
+      <div class="feature">
+        <div class="icon orange">+</div>
+        <h5>Programs for Everyone</h5>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Simple animation for features
+    const features = document.querySelectorAll('.feature');
+    features.forEach((f, i) => {
+      f.style.opacity = 0;
+      f.style.transform = "translateY(20px)";
+      setTimeout(() => {
+        f.style.transition = "all 0.6s ease";
+        f.style.opacity = 1;
+        f.style.transform = "translateY(0)";
+      }, 300 * i);
+    });
+  </script>
+
+  <script>
+    // Simple animation on scroll
+    const cards = document.querySelectorAll('.card');
+    window.addEventListener('scroll', () => {
+      cards.forEach(card => {
+        const rect = card.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 50) {
+          card.style.opacity = '1';
+          card.style.transform = 'translateY(0)';
+        }
+      });
+    });
+  </script>
+   <!-- Footer Section -->
+    <section class="footer1">
+
+    </section>
+  <section class="footer">
+    <div class="container">
+      <div class="row">
+        <!-- About Section -->
+        <div class="col-md-4">
+          <h5>About Kidoos</h5>
+          <p>Assertively develop team driven niche market is and revolutionary services re Synergistically parallel task n trinsically re intermediate best credibly.</p>
+          <div class="contact-info">
+            <p><i class="fa-solid fa-phone"></i> +974 656566666565</p>
+            <p><i class="fa-solid fa-location-dot"></i> Doha, Qatar</p>
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+          </div>
+        </div>
+
+        <!-- Recent Blog Post -->
+        <div class="col-md-4">
+          <h5>Recent Blog Post</h5>
+          <div class="blog-item">
+            <img src="indimg4.jpg" alt="Blog 1">
+            <div>
+              <p>When we think of school, the first things that often come to mind are classrooms, textbooks, and homework.</p>
+              <small class="text-muted">April 08, 2025</small>
+            </div>
+          </div>
+
+          <div class="blog-item">
+            <img src="indimg5.jpg" alt="Blog 2">
+            <div>
+              <p>When we think of school, the first things that often come to mind are classrooms, textbooks, and homework.</p>
+              <small class="text-muted">April 08, 2025</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subscribe Section -->
+        <div class="col-md-4">
+          <h5>Sign Up for open day</h5>
+          <p>Enter your email and get latest updates and offers subscribe us</p>
+          <div class="subscribe">
+            <input type="email" placeholder="Email">
+            <button id="subscribeBtn">SUBSCRIBE NOW!</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Successfully</title>
+
+  <style>
+    body {
+      background-color: #dcdcdc;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+      max-width: 600px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    .success-btn {
+      margin-top: -70px;
+      background-color: #7b00b9;
+      color: white;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      position: relative;
+      z-index: 1;
+      transition: all 0.3s ease;
+    }
+
+    .success-btn:hover {
+      background-color: #5a0087;
+      transform: scale(1.05);
+    }
+
+    .social-text {
+      margin-top: 20px;
+      color: #007bff;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .social-icons {
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      text-decoration: none;
+      display: inline-block;
+      margin: 0 8px;
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+      border-radius: 50%;
+      color: #fff;
+      font-size: 18px;
+      transition: all 0.3s ease;
+    }
+
+    .facebook { background: #3b5998; }
+    .twitter { background: #55acee; }
+    .linkedin { background: #0077b5; }
+    .instagram { background: #e4405f; }
+    .pinterest { background: #bd081c; }
+
+    .social-icons a:hover {
+      opacity: 0.8;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Replace the image source with your own image file -->
+    <img src="loginsuccessful.html" alt="Kids Learning" />
+
+    <button class="success-btn" id="loginBtn">LOGIN SUCCESSFULLY</button>
+
+    <div class="social-text">Login with Social Media</div>
+
+    <div class="social-icons">
+      <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="pinterest"><i class="fab fa-pinterest"></i></a>
+    </div>
+  </div>
+
+  <!-- Font Awesome for icons -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+
+  <!-- JavaScript -->
+  <script>
+    // Add simple interactivity
+    document.getElementById("loginBtn").addEventListener("click", function () {
+      alert("Welcome! You have logged in successfully 🎉");
+    });
+  </script>
+</body>
+</html>

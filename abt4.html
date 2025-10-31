@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Profile | Joly Smith</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+      padding: 60px 100px;
+    }
+
+    /* ================= PROFILE SECTION ================= */
+    .profile-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 60px;
+    }
+
+    .profile-image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-image img {
+      width: 400px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .profile-details {
+      flex: 1;
+      max-width: 600px;
+    }
+
+    .profile-details h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 5px;
+    }
+
+    .profile-details h4 {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .profile-details p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .info-section {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 25px;
+      flex-wrap: wrap;
+    }
+
+    .info-left {
+      font-weight: 600;
+      color: #000;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .info-right {
+      text-align: right;
+      color: #444;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .join-btn {
+      display: inline-block;
+      background-color: #800080;
+      color: #fff;
+      padding: 10px 35px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      font-weight: 500;
+      margin-top: 30px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .join-btn:hover {
+      background-color: #660066;
+    }
+
+    /* ================= SKILLS & AWARDS SECTION ================= */
+    .bottom-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-top: 80px;
+      flex-wrap: wrap;
+      gap: 60px;
+    }
+
+    .skills, .awards {
+      flex: 1;
+    }
+
+    .skills h3, .awards h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .skills-list {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .skill {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .circle {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: conic-gradient(
+        var(--color) calc(var(--percent) * 1%),
+        #eee calc(var(--percent) * 1%)
+      );
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      color: #333;
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .awards-list {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .award {
+      text-align: center;
+    }
+
+    .award img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+    }
+
+    .award p {
+      margin-top: 10px;
+      font-weight: 500;
+    }
+
+    @media (max-width: 992px) {
+      body {
+        padding: 40px 20px;
+      }
+
+      .profile-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-image img {
+        width: 300px;
+        height: 300px;
+      }
+
+      .info-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .info-right {
+        text-align: center;
+      }
+
+      .bottom-section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ================= PROFILE SECTION ================= -->
+  <div class="profile-container">
+    <div class="profile-image">
+      <img src="joly smith.jpg" alt="Joly Smith" />
+    </div>
+
+    <div class="profile-details">
+      <h2>Joly Smith</h2>
+      <h4>Pre - KG Teacher</h4>
+
+      <p>
+        Enthusias expedite client-focused growth strategies whereas
+        client-centered infrastructure intrinsically grow optimal e-tailers
+        rather than effective information. Collaboratively optimize partnerships
+        and frictionless deliverables.
+      </p>
+      <p>
+        Expedite client-focused growth strategies whereas client-centered
+        infrastructure intrinsically grow optimal e-tailers rather than
+        effective information. Collaboratively optimize partnerships and
+        frictionless deliverables proactively parallel task emerging deliverables
+        without focused benefits.
+      </p>
+
+      <div class="info-section">
+        <div class="info-left">
+          <span>Addresses</span>
+          <span>Email</span>
+          <span>Phone</span>
+          <span>Website</span>
+          <span>Interview</span>
+        </div>
+        <div class="info-right">
+          <span>2 & 7 Melbourne, Australia</span>
+          <span>info@gmail.com</span>
+          <span>+021 548 736 982, 01236985</span>
+          <span>www.kidoos.com</span>
+          <span>Read The Interview</span>
+        </div>
+      </div>
+
+      <button class="join-btn" id="joinBtn">JOIN</button>
+    </div>
+  </div>
+
+  <!-- ================= SKILLS & AWARDS SECTION ================= -->
+  <div class="bottom-section">
+    <!-- Personal Skills -->
+    <div class="skills">
+      <h3>Personal Skill</h3>
+      <div class="skills-list">
+        <div class="skill">
+          <div class="circle" style="--color:#4CAF50; --percent:96">96%</div>
+          <p>English</p>
+        </div>
+        <div class="skill">
+          <div class="circle" style="--color:purple; --percent:97">97%</div>
+          <p>Hindi</p>
+        </div>
+        <div class="skill">
+          <div class="circle" style="--color:orangered; --percent:80">80%</div>
+          <p>French</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Awards -->
+    <div class="awards">
+      <h3>Awards</h3>
+      <div class="awards-list">
+        <div class="award">
+          <img src="award2020.jpg" alt="Award 2020" />
+          <p>Award 2020</p>
+        </div>
+        <div class="award">
+          <img src="award2021.jpg" alt="Award 2021" />
+          <p>Award 2021</p>
+        </div>
+        <div class="award">
+          <img src="award2022.jpg" alt="Award 2022" />
+          <p>Award 2022</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // JOIN button action
+    const joinBtn = document.getElementById('joinBtn');
+    joinBtn.addEventListener('click', () => {
+      alert('Thank you for showing interest in joining Joly Smith’s class!');
+    });
+  </script>
+</body>
+</html>

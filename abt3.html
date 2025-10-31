@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Most Popular Teachers</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #000;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 50px;
+    }
+
+    .teachers-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .teacher-card {
+      background-color: #fff;
+      border: 1px solid #f1f1f1;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      width: 280px;
+      padding: 30px 20px;
+      transition: all 0.3s ease;
+    }
+
+    .teacher-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .teacher-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .teacher-name {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .teacher-subject {
+      font-size: 1rem;
+      color: #333;
+      font-weight: 500;
+    }
+
+    @media (max-width: 768px) {
+      .teacher-card {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h2>OUR MOST POPULAR TEACHERS</h2>
+
+  <div class="teachers-container">
+    <div class="teacher-card">
+      <img src="john.jpg" alt="John" class="teacher-img" />
+      <div class="teacher-name">John</div>
+      <div class="teacher-subject">French Teacher</div>
+    </div>
+
+    <a href="abt4.html"><div class="teacher-card">
+      <img src="joly smith.jpg" alt="Joly Smith" class="teacher-img" />
+      <div class="teacher-name">Joly Smith</div>
+      <div class="teacher-subject">Pre-KG Teacher</div>
+    </div></a>
+
+    <div class="teacher-card">
+      <img src="sara.jpg" alt="Sara" class="teacher-img" />
+      <div class="teacher-name">Sara</div>
+      <div class="teacher-subject">English Teacher</div>
+    </div>
+  </div>
+
+  <script>
+    // Optional: simple hover animation or JS interactivity if needed
+    const cards = document.querySelectorAll('.teacher-card');
+    cards.forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        card.style.backgroundColor = '#fafafa';
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.backgroundColor = '#fff';
+      });
+    });
+  </script>
+</body>
+</html>

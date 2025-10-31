@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kidoos Course Features</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: #222;
+    }
+
+    .course-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 5%;
+      gap: 40px;
+    }
+
+    .course-img {
+      flex: 1;
+      min-width: 320px;
+      text-align: center;
+    }
+
+    .course-img img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .course-details {
+      flex: 1;
+      min-width: 320px;
+    }
+
+    .course-details h2 {
+      color: #001b5e;
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 12px 0;
+      font-size: 16px;
+    }
+
+    .feature i {
+      width: 28px;
+      height: 28px;
+      text-align: center;
+      line-height: 28px;
+      border-radius: 50%;
+      color: #fff;
+      margin-right: 10px;
+    }
+
+    .feature span {
+      flex: 1;
+      font-weight: 500;
+    }
+
+    .feature small {
+      flex: 1;
+      text-align: right;
+      color: #555;
+    }
+
+    /* Icon colors */
+    .fa-bell { background: #00c853; }        /* green */
+    .fa-user { background: #9c27b0; }       /* purple */
+    .fa-users { background: #ff9800; }      /* orange */
+    .fa-bus { background: #f44336; }        /* red */
+    .fa-book { background: #2196f3; }       /* blue */
+    .fa-clock { background: #009688; }      /* teal */
+    .fa-star { background: #ffeb3b; color: #000; }  /* yellow */
+    .fa-coins { background: #9c27b0; }      /* purple */
+
+    .rating {
+      color: gold;
+      letter-spacing: 3px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      background: #7b1fa2;
+      color: #fff;
+      padding: 14px 40px;
+      font-weight: 600;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #9c27b0;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 900px) {
+      .course-section {
+        flex-direction: column;
+      }
+      .course-details {
+        text-align: center;
+      }
+      .feature {
+        justify-content: center;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="course-section">
+    <div class="course-img">
+      <img src="indimg3.jpg" alt="Kids Learning">
+    </div>
+
+    <div class="course-details">
+      <h2>Course Features</h2>
+
+      <div class="feature"><i class="fa-solid fa-bell"></i><span>Start Date</span><small>24 March 2024</small></div>
+      <div class="feature"><i class="fa-solid fa-user"></i><span>Years Old</span><small>4 to 6 years</small></div>
+      <div class="feature"><i class="fa-solid fa-users"></i><span>Class Size</span><small>20 - 30 kids</small></div>
+      <div class="feature"><i class="fa-solid fa-bus"></i><span>Carry Time</span><small>05 hours / 6 days</small></div>
+      <div class="feature"><i class="fa-solid fa-book"></i><span>Class Duration</span><small>10 - 12 months</small></div>
+      <div class="feature"><i class="fa-solid fa-clock"></i><span>Class Time</span><small>09:00 am - 12:00 pm</small></div>
+      <div class="feature"><i class="fa-solid fa-star"></i><span>Rating</span>
+        <small class="rating">★★★★★</small>
+      </div>
+      <div class="feature"><i class="fa-solid fa-coins"></i><span>Tuition Fee</span><small>$2500</small></div>
+
+      <a href="abt3.html" class="btn">CHOOSE THE TEACHER</a>
+    </div>
+  </section>
+
+  <script>
+    // Add smooth button hover glow
+    const btn = document.querySelector('.btn');
+    btn.addEventListener('mouseenter', () => btn.style.boxShadow = '0 0 20px rgba(156, 39, 176, 0.6)');
+    btn.addEventListener('mouseleave', () => btn.style.boxShadow = 'none');
+  </script>
+
+</body>
+</html>

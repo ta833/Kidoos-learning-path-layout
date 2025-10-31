@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kidoos Learning Path</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    /* General */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f8ff;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Top bar */
+    .top-bar {
+      background-color: #8b008b;
+      color: white;
+      padding: 8px 0;
+      font-size: 15px;
+    }
+
+    .top-bar i {
+      color: #fff;
+      margin-right: 8px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 10px 0;
+    }
+
+    .navbar-brand img {
+      height: 55px;
+      animation: logoZoom 3s infinite alternate ease-in-out;
+    }
+
+    @keyframes logoZoom {
+      from { transform: scale(1); }
+      to { transform: scale(1.15); }
+    }
+
+    .navbar-nav .nav-link {
+      font-weight: 600;
+      color: #333;
+      margin-right: 15px;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .dropdown-item:hover {
+      color: #ff6600;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: url('indimg1.jpg') no-repeat center/cover;
+      height: 90vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+
+    .hero-section1 {
+      background: url('indimg2.jpg') no-repeat center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+
+    /* Animated Boxes */
+    .info-box {
+      position: absolute;
+      background: linear-gradient(135deg, #003366, #0099cc);
+      color: white;
+      padding: 30px;
+      border-radius: 20px 0 20px 0;
+      width: 340px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: scale(0.8);
+      transition: all 1s ease;
+    }
+
+    .info-box.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .info-box .offer {
+      background-color: orange;
+      color: white;
+      font-weight: 700;
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      transform: rotate(10deg);
+      margin-top: 10px;
+    }
+
+    /* Box positions */
+    .top-left { top: 60px; left: 80px; }
+    .top-right { top: 60px; right: 80px; }
+    .bottom-right { bottom: 60px; right: 80px; }
+
+    /* Classes Section */
+    .container1 {
+      background: linear-gradient(to bottom right, #f9b7b7, #ffd6d6);
+      padding: 60px 0;
+      margin: 0;
+    }
+
+    h2.section-title {
+      text-align: center;
+      color: #fff;
+      font-weight: 700;
+      margin-bottom: 40px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .class-card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .class-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .class-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .teacher {
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    .teacher img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .price {
+      color: #ff6600;
+      font-weight: 700;
+      font-size: 18px;
+      float: right;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #555;
+      font-weight: 500;
+    }
+
+    .bar { height: 6px; border-radius: 10px; margin-top: 5px; }
+    .bar.green { background: #4CAF50; }
+    .bar.purple { background: #800080; }
+    .bar.orange { background: #FF6600; }
+
+    /* Facilities Section */
+    .facilities-section {
+      background: linear-gradient(90deg, #d52d2d 0%, #e96c6c 100%);
+      color: #fff;
+      padding: 80px 0;
+      margin: 0;
+    }
+
+    /* Testimonials */
+    .testimonial-section {
+      padding: 80px 0;
+      text-align: center;
+      color: white;
+      background: linear-gradient(180deg, #6a0dad 0%, #d46de1 100%);
+      margin: 0;
+    }
+
+    /* Footer */
+    .footer1 {
+      background: url('indimg7.jpg') no-repeat center top;
+      height: 60vh;
+      background-size: cover;
+      margin: 0;
+    }
+
+    .footer {
+      background-color: #b8e5ff;
+      padding: 60px 20px;
+      margin: 0;
+    }
+
+    .footer h5 { color: #2d009e; font-weight: 700; margin-bottom: 20px; }
+    .footer p { color: #333; font-size: 15px; margin-bottom: 10px; }
+
+    .social-icons a {
+      display: inline-block;
+      margin: 8px;
+      background: #fff;
+      color: #2d009e;
+      width: 38px;
+      height: 38px;
+      line-height: 38px;
+      border-radius: 50%;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      background: #7a00cc;
+      color: #fff;
+    }
+
+    .subscribe input, .subscribe button {
+      width: 100%;
+      border-radius: 10px;
+      padding: 12px 15px;
+    }
+
+    .subscribe button {
+      background-color: #7a00cc;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      margin-top: 10px;
+    }
+
+    .subscribe button:hover {
+      background-color: #580099;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container d-flex justify-content-between">
+      <div><i class="fa-regular fa-clock"></i> 9:30am - 6:30pm Mon - Sun</div>
+      <div><i class="fa-solid fa-phone"></i> +974 44488899966</div>
+      <div><i class="fa-solid fa-location-dot"></i> Doha, Qatar</div>
+    </div>
+  </div>
+
+  <!-- Navbar with Dropdowns -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="logo.jpg" alt="Kidoos Logo">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item"><a class="nav-link text-success" href="#">ABOUT</a></li>
+
+          <!-- Classes Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-warning" href="#" data-bs-toggle="dropdown">CLASSES</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Group Discussion</a></li>
+              <li><a class="dropdown-item" href="#">One to One</a></li>
+            </ul>
+          </li>
+
+          <!-- Blog Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-primary" href="#" data-bs-toggle="dropdown">BLOG</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Blog Grid</a></li>
+            </ul>
+          </li>
+
+          <!-- Pages Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-danger" href="#" data-bs-toggle="dropdown">PAGES</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Our Teachers</a></li>
+              <li><a class="dropdown-item" href="#">Gallery</a></li>
+              <li><a class="dropdown-item" href="#">FAQ</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link text-primary" href="#">CONTACT</a></li>
+        </ul>
+        
+
+        <button class="btn btn-danger ms-3">LOGIN</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="info-box top-left active">
+      <p>Our School is Best</p>
+      <h3>For your child's future</h3>
+      <p>We provide a joyful learning experience for your kids with expert teachers and modern facilities.</p>
+      <div class="offer">SPECIAL OFFER 70%</div>
+    </div>
+  </section>
+
+  <section class="hero-section1"></section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const boxes = document.querySelectorAll('.info-box');
+    let index = 0;
+
+    function animateBoxes() {
+      boxes.forEach((box, i) => {
+        box.classList.remove('active');
+        if (i === index) box.classList.add('active');
+      });
+      index = (index + 1) % boxes.length;
+    }
+    setInterval(animateBoxes, 3000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kidoos Footer Section</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: url('indimg7.jpg') no-repeat center top;
+      background-size: cover;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .footer {
+      background: url('indimg7.jpg') no-repeat center top;
+      background-color: #b8e5ff;
+      border-top-left-radius: 60px;
+      border-top-right-radius: 60px;
+      padding: 60px 20px;
+      margin-top: 200px;
+    }
+
+    .footer h5 {
+      color: #2d009e;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .footer p {
+      color: #333;
+      font-size: 15px;
+    }
+
+    .contact-info i {
+      color: #7a00cc;
+      margin-right: 10px;
+    }
+
+    .social-icons a {
+      display: inline-block;
+      margin: 8px;
+      background: #fff;
+      color: #2d009e;
+      width: 38px;
+      height: 38px;
+      line-height: 38px;
+      border-radius: 50%;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      background: #7a00cc;
+      color: #fff;
+    }
+
+    .blog-item {
+      display: flex;
+      margin-bottom: 15px;
+    }
+
+    .blog-item img {
+      width: 80px;
+      height: 80px;
+      border-radius: 10px;
+      margin-right: 15px;
+      object-fit: cover;
+    }
+
+    .subscribe input {
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin-top: 10px;
+    }
+
+    .subscribe button {
+      background-color: #7a00cc;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 20px;
+      margin-top: 15px;
+      width: 100%;
+      transition: 0.3s;
+    }
+
+    .subscribe button:hover {
+      background-color: #580099;
+    }
+
+    @media (max-width: 768px) {
+      .footer {
+        text-align: center;
+      }
+      .blog-item {
+        flex-direction: column;
+        align-items: center;
+      }
+      .blog-item img {
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Footer Section -->
+  <section class="footer">
+    <div class="container">
+      <div class="row">
+        
+        <!-- About Section -->
+        <div class="col-md-4">
+          <h5>About Kidoos</h5>
+          <p>Assertively develop team driven niche market is and revolutionary services re Synergistically parallel task n trinsically re intermediate best credibly.</p>
+          <div class="contact-info">
+            <p><i class="fa-solid fa-phone"></i> +974 656566666565</p>
+            <p><i class="fa-solid fa-location-dot"></i> Doha, Qatar</p>
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+          </div>
+        </div>
+
+        <!-- Recent Blog Post -->
+        <div class="col-md-4">
+          <h5>Recent Blog Post</h5>
+          <div class="blog-item">
+            <img src="indimg4.jpg" alt="Blog 1">
+            <div>
+              <p>When we think of school, the first things that often come to mind are classrooms, textbooks, and homework.</p>
+              <small class="text-muted">April 08, 2025</small>
+            </div>
+          </div>
+
+          <div class="blog-item">
+            <img src="indimg5.jpg" alt="Blog 2">
+            <div>
+              <p>When we think of school, the first things that often come to mind are classrooms, textbooks, and homework.</p>
+              <small class="text-muted">April 08, 2025</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subscribe Section -->
+        <div class="col-md-4">
+          <h5>Sign Up for open day</h5>
+          <p>Enter your email and get latest updates and offers subscribe us</p>
+          <div class="subscribe">
+            <input type="email" placeholder="Email">
+            <button id="subscribeBtn">SUBSCRIBE NOW!</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Optional JS for button -->
+  <script>
+    document.getElementById("subscribeBtn").addEventListener("click", () => {
+      alert("Thank you for subscribing!");
+    });
+  </script>
+</body>
+</html>
